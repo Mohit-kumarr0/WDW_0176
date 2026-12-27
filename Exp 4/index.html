@@ -1,52 +1,98 @@
 
 <!DOCTYPE html>
-<html lang="en">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html>
 <head>
     <title>Hotel Room Booking Form</title>
+
+    <style>
+        .container {
+            width: 245px;
+            border: 2px solid black;
+            padding: 10px;
+            margin: 20px auto;
+            text-align: center;
+            font-family: "Times New Roman";
+        }
+
+        h2 {
+            font-size: 18px;
+            margin-top: 3px;
+        }
+
+        label {
+            font-size: 10px;
+        }
+
+        input, select {
+            width: 85px;
+            font-size: 10px;
+            margin-bottom: 5px;
+        }
+
+        textarea {
+            width: 175px;
+            height: 30px;
+            font-size: 10px;
+        }
+
+        button {
+            font-size: 10px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <div style="width:250px; border:2px solid black; padding:10px; margin:50px auto; text-align:center;">
+<div class="container">
 
-        <h3>Hotel Room Booking Form</h3>
+    <h2>Hotel Room Booking Form</h2>
 
-        <form>
-            <label for="name">Full Name:</label>
-            <input type="text" id="name" name="name"><br><br>
+    <form>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email"><br><br>
+        <label>Full Name:</label>
+        <input type="text" name="name">
+        <br>
 
-            <label for="phone">Phone:</label>
-            <input type="tel" id="phone" name="phone"><br><br>
+        <label>Email:</label>
+        <input type="email" name="email">
+        <br>
 
-            <label for="checkin">Check-in Date:</label>
-            <input type="date" id="checkin" name="checkin"><br><br>
+        <label>Phone:</label>
+        <input type="tel" name="phone">
+        <br>
 
-            <label for="checkout">Check-out Date:</label>
-            <input type="date" id="checkout" name="checkout"><br><br>
+        <label>Check-in Date:</label>
+        <input type="date" name="checkin">
+        <br>
 
-            <label for="room">Room Type:</label>
-            <select id="room" name="room">
-                <option>Single Room</option>
-                <option>Double Room</option>
-                <option>Deluxe Room</option>
-            </select><br><br>
+        <label>Check-out Date:</label>
+        <input type="date" name="checkout">
+        <br>
 
-            <label for="guests">Number of Guests:</label>
-            <input type="number" id="guests" name="guests" min="1"><br><br>
+        <label>Room Type:</label>
+        <select name="room">
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+        </select>
+        <br>
 
-            <label for="requests">Special Requests:</label><br><br>
-            <textarea id="requests" name="requests" rows="4" cols="30"></textarea><br><br>
+        <label>Number of Guests:</label>
+        <input type="number" name="guests">
+        <br>
 
-            <button type="submit">Book Now</button>
-            <button type="reset">Reset Form</button>
+        <label>Special Requests:</label>
+        <br>
 
-        </form>
+        <textarea name="requests"></textarea>
+        <br><br>
 
-    </div>
+        <button type="submit">Book Now</button>
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+</div>
 
 </body>
 </html>
