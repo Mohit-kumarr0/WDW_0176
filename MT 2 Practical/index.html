@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #e0f7f2;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 650px;
+            min-height: 700px;
+            background-color: #c9eeeb;
+            padding: 30px 40px;
+            text-align: center;
+            position: relative;
+            border-radius: 10px;
+        }
+
+        .heading {
+            display: inline-block;
+            background-color: #5558a0;
+            color: white;
+            padding: 15px 40px;
+            font-size: 32px;
+            border-radius: 15px;
+            margin-top: -15px;
+            margin-bottom: 35px;
+        }
+
+        .login-box {
+            background-color: #e2f6f0;
+            width: 100%;
+            max-width: 490px;
+            margin: auto;
+            padding: 30px 25px;
+            border-radius: 20px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+        }
+
+        .profile {
+            width: 125px;
+            height: 125px;
+            background-color: #626de8;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile svg {
+            width: 85px;
+            height: 85px;
+            fill: #e2f6f0;
+        }
+
+        h1 {
+            font-size: 38px;
+            color: #344b4c;
+            margin-bottom: 25px;
+        }
+
+        .input-box {
+            display: flex;
+            align-items: center;
+            border: 2px solid #d4e9e3;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 18px;
+            background-color: #e2f6f0;
+        }
+
+        .input-box span {
+            font-size: 27px;
+            margin-right: 20px;
+            color: #607b7a;
+        }
+
+        .input-box input {
+            width: 100%;
+            border: none;
+            outline: none;
+            background: transparent;
+            font-size: 23px;
+            color: #455b5a;
+        }
+
+        .input-box input::placeholder {
+            color: #819b98;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 15px;
+            background-color: #626fe9;
+            border: none;
+            border-radius: 12px;
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+
+        .forgot {
+            display: inline-block;
+            margin-top: 25px;
+            font-size: 23px;
+            color: #6378ce;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 95%;
+                min-height: auto;
+                padding: 25px 15px;
+            }
+
+            .heading {
+                font-size: 25px;
+            }
+
+            .login-box {
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2 class="heading">1. Login Page</h2>
+
+        <div class="login-box">
+
+            <div class="profile">
+                <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="30" r="20"/>
+                    <path d="M15 85 C15 55 85 55 85 85 Q85 95 50 95 Q15 95 15 85Z"/>
+                </svg>
+            </div>
+
+            <h1>Student Login</h1>
+
+            <form>
+
+                <div class="input-box">
+                    <span>👤</span>
+                    <input type="text" placeholder="Username" required>
+                </div>
+
+                <div class="input-box">
+                    <span>🔒</span>
+                    <input type="password" placeholder="Password" required>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Login
+                </button>
+
+                <a href="#" class="forgot">Forgot Password?</a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
